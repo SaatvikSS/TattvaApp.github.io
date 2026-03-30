@@ -1,3 +1,5 @@
+<style> p.view { display: none !important; } </style>
+
 # Privacy Policy
 *Last Updated: March 2026*
 
@@ -17,4 +19,4 @@ We leverage modern security practices to keep your data encrypted in transit and
 You have the right to access, edit, or permanently delete your account and all associated reflection data at any time directly from the app's settings.
 
 ## 6. Contact Us
-If you have any questions regarding this Privacy Policy or your data, please reach out to us.
+If you have any questions regarding this Privacy Policy or your data, please reach out to us at [support@tattva.com](mailto:support@tattva.com).

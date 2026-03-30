@@ -1,3 +1,5 @@
+<style> p.view { display: none !important; } </style>
+
 # Terms of Service
 *Last Updated: March 2026*
 
@@ -18,3 +20,6 @@ You agree not to use the app for any unlawful purpose, or to upload any content 
 
 ## 6. Changes to Terms
 We reserve the right to modify these terms at any time. We will provide notice of significant changes through the app updates.
+
+## 7. Contact Us
+If you have any questions about these Terms, please contact us at [support@tattva.com](mailto:support@tattva.com).
